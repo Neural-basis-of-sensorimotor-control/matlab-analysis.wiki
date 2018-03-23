@@ -1,1 +1,0 @@
-https://github.com/Neural-basis-of-sensorimotor-control/screenshots/blob/master/everything1.PNG
